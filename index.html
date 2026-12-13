@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shaxcorner | Content Creation Mastery with CapCut</title>
+<meta name="claude:search" content="Light green landing page for Shaxcorner, an online course that teaches beginners to become content creators using CapCut. Has About, Why CapCut, Services, What you will learn, How to join, course details with the 7:00 PM class time, and a Contact section. When a visitor taps an enroll or chat button, a pop-up asks for their name and email before opening WhatsApp.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+  --bg:#f4fcf6;--soft:#e4f7ea;--soft2:#d2f1dc;--accent:#8fe3a8;--accent-hover:#7bd997;--text:#16301f;--muted:#4a6654;--border:#bfe8cc;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+nav{background:var(--soft);border-bottom:1px solid var(--border)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+.logo{font-weight:800;font-size:1.1rem}
+nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 18px}
+nav a{color:var(--text);text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{text-decoration:underline}
+.hero{background:linear-gradient(180deg,var(--soft2),var(--bg));text-align:center;padding:72px 0 64px}
+.tag{display:inline-block;background:var(--accent);color:var(--text);border-radius:99px;padding:5px 16px;font-size:.85rem;font-weight:700;margin-bottom:18px}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.12;margin:0 0 16px;letter-spacing:-.02em}
+.hero p{font-size:1.1rem;max-width:620px;margin:0 auto 26px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:var(--text);font-weight:800;text-decoration:none;padding:15px 30px;border-radius:12px;font-size:1.05rem;border:2px solid var(--text);transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px);background:var(--accent-hover)}
+.pills{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.pills span{background:var(--bg);border:1px solid var(--border);border-radius:99px;padding:6px 14px;font-size:.9rem;font-weight:600}
+section{padding:60px 0}
+section.alt{background:var(--soft)}
+h2{font-size:clamp(1.5rem,4vw,2.1rem);margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:0 auto 32px;max-width:580px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--soft);border:1px solid var(--border);border-radius:16px;padding:22px}
+.alt .card{background:var(--bg)}
+.card .ic{font-size:1.7rem;margin-bottom:8px}
+.card h3{margin:0 0 6px;font-size:1.1rem}
+.card p{margin:0;color:var(--muted);font-size:.97rem}
+.about{max-width:700px;margin:0 auto;text-align:center;font-size:1.05rem;color:var(--muted)}
+.about b{color:var(--text)}
+.steps{display:grid;gap:14px;max-width:640px;margin:0 auto;counter-reset:s}
+.step{display:flex;gap:16px;align-items:flex-start;background:var(--bg);border:1px solid var(--border);border-radius:14px;padding:18px}
+.step:before{counter-increment:s;content:counter(s);flex:none;width:36px;height:36px;border-radius:50%;background:var(--accent);display:grid;place-items:center;font-weight:800}
+.step b{display:block}
+.step span{color:var(--muted);font-size:.97rem}
+.box{max-width:560px;margin:0 auto;background:var(--bg);border:2px solid var(--accent);border-radius:20px;padding:28px}
+.box h3{margin:0 0 12px;text-align:center}
+.row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--border)}
+.row:last-of-type{border-bottom:0}
+.row span{color:var(--muted)}
+.row b{text-align:right}
+.box .btn{display:block;text-align:center;margin-top:20px}
+.contact{text-align:center}
+.contact .num{font-size:1.5rem;font-weight:800;margin:10px 0 4px}
+.contact p{color:var(--muted);margin:0 0 20px}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0) scale(1)}25%{transform:translateY(-6px) rotate(-10deg) scale(1.15)}75%{transform:translateY(-3px) rotate(10deg) scale(1.1)}}
+@keyframes playbar{0%{width:0}100%{width:100%}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(79,207,120,.75)}70%{box-shadow:0 0 0 18px rgba(79,207,120,0)}100%{box-shadow:0 0 0 0 rgba(79,207,120,0)}}
+@keyframes shine{0%{left:-60%}60%,100%{left:140%}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 rgba(143,227,168,0)}50%{box-shadow:0 0 30px rgba(79,207,120,.6)}}
+@keyframes flow{to{background-position:-200% 0}}
+@keyframes wave{0%,100%{background:transparent}50%{background:var(--soft2)}}
+#why .card{position:relative;overflow:hidden;animation:float 4s ease-in-out infinite}
+#why .card:nth-child(2){animation-delay:.6s}
+#why .card:nth-child(3){animation-delay:1.2s}
+#why .card:after{content:"";position:absolute;left:0;bottom:0;height:5px;background:var(--accent);animation:playbar 3s linear infinite}
+#why .ic{display:inline-block;animation:bob 2.4s ease-in-out infinite}
+#why .card:nth-child(2) .ic{animation-delay:.5s}
+#why .card:nth-child(3) .ic{animation-delay:1s}
+.btn.wa{position:relative;overflow:hidden;animation:pulse 1.8s ease-out infinite}
+.btn.wa:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:shine 2.6s ease-in-out infinite}
+.box{position:relative;overflow:hidden;animation:glow 2.5s ease-in-out infinite}
+.box:before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:linear-gradient(90deg,var(--accent),#4fcf78,var(--accent));background-size:200% 100%;animation:flow 3s linear infinite}
+.box .row{padding:11px 10px;border-radius:8px;animation:wave 4s ease-in-out infinite}
+.box .row:nth-of-type(2){animation-delay:.5s}
+.box .row:nth-of-type(3){animation-delay:1s}
+.box .row:nth-of-type(4){animation-delay:1.5s}
+.box .row:nth-of-type(5){animation-delay:2s}
+@keyframes sway{0%,100%{transform:translateY(0) rotate(0)}33%{transform:translateY(-8px) rotate(-1.2deg)}66%{transform:translateY(-4px) rotate(1.2deg)}}
+@keyframes sweep{0%{left:-70%}55%,100%{left:140%}}
+@keyframes spin{0%,100%{transform:scale(1) rotate(0)}50%{transform:scale(1.25) rotate(12deg)}}
+@keyframes edge{0%,100%{border-color:var(--border);box-shadow:0 0 0 rgba(79,207,120,0)}50%{border-color:#4fcf78;box-shadow:0 6px 22px rgba(79,207,120,.45)}}
+@keyframes lift{0%,100%{transform:translateX(0)}50%{transform:translateX(8px)}}
+@keyframes grow{0%{width:0}60%,100%{width:100%}}
+#services .card{position:relative;overflow:hidden;animation:sway 5s ease-in-out infinite}
+#services .card:nth-child(2){animation-delay:.7s}
+#services .card:nth-child(3){animation-delay:1.4s}
+#services .card:nth-child(4){animation-delay:2.1s}
+#services .card:after{content:"";position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(143,227,168,.6),transparent);transform:skewX(-20deg);animation:sweep 3.5s ease-in-out infinite}
+#services .ic{display:inline-block;animation:spin 2.6s ease-in-out infinite}
+#services .card:nth-child(2) .ic{animation-delay:.6s}
+#services .card:nth-child(3) .ic{animation-delay:1.2s}
+#services .card:nth-child(4) .ic{animation-delay:1.8s}
+#learn .card{animation:edge 3.2s ease-in-out infinite,lift 4s ease-in-out infinite}
+#learn .card:nth-child(2){animation-delay:.8s}
+#learn .card:nth-child(3){animation-delay:1.6s}
+#learn .card:nth-child(4){animation-delay:2.4s}
+#learn .card h3{position:relative;padding-bottom:8px}
+#learn .card h3:after{content:"";position:absolute;left:0;bottom:0;height:3px;background:var(--accent);animation:grow 3s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+.modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(22,48,31,.55);overflow-y:auto}
+.modal.open{display:flex}
+.dialog{position:relative;width:100%;max-width:420px;background:var(--bg);border:3px solid var(--accent);border-radius:20px;padding:28px 24px;animation:rise .5s ease both}
+.dialog h3{margin:0 0 6px;font-size:1.4rem;text-align:center}
+.dialog p{margin:0 0 14px;text-align:center;color:var(--muted);font-size:.97rem}
+.dialog label{display:block;font-weight:700;font-size:.9rem;margin:12px 0 6px}
+.dialog input{width:100%;padding:13px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;background:var(--soft);color:var(--text);font-family:inherit}
+.dialog input:focus{outline:none;border-color:#4fcf78}
+.dialog .btn{width:100%;margin-top:14px;cursor:pointer;font-family:inherit}
+.btn.go{position:relative;overflow:hidden;animation:pulse 1.8s ease-out infinite}
+.close{position:absolute;top:8px;right:12px;background:none;border:0;font-size:1.8rem;line-height:1;cursor:pointer;color:var(--muted)}
+.err{color:#b3261e;font-size:.9rem;min-height:1.2em;margin-top:10px;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important}}
+footer{text-align:center;padding:26px 20px;background:var(--soft2);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="logo">🎬 Shaxcorner</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#why">Why CapCut</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#learn">What you’ll learn</a></li>
+      <li><a href="#join">How to join</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag">Shaxcorner · 100% Online Course</div>
+    <h1>Become a Content Creator with CapCut</h1>
+    <p>Learn to edit videos that people actually watch and share, even if you’re a complete beginner.</p>
+    <a class="btn wa" href="#">Enroll Now on WhatsApp</a>
+    <div class="pills"><span>📅 <span class="startdate"></span></span><span>🕖 7:00 PM</span><span>💻 Online</span></div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About the course</h2>
+    <p class="sub">Shaxcorner presents: Content Creation Mastery with CapCut</p>
+    <p class="about">This is an <b>online course</b> that teaches you how to create great content using <b>CapCut</b>. You’ll learn step by step, from your very first edit to videos that are ready to post, and you can join from anywhere using just your phone.</p>
+  </div>
+</section>
+
+<section id="why" class="alt">
+  <div class="wrap">
+    <h2>Why learn CapCut?</h2>
+    <p class="sub">CapCut is one of the easiest and most powerful video editors for TikTok, Reels, and YouTube Shorts, and it works right on your phone.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">🎬</div><h3>Create engaging videos</h3><p>Make content that holds attention and grows your audience.</p></div>
+      <div class="card"><div class="ic">✨</div><h3>Master the tools</h3><p>Effects, transitions, captions, music, and templates, step by step.</p></div>
+      <div class="card"><div class="ic">💰</div><h3>Turn content into income</h3><p>Use your skills for your own brand, clients, or a growing business.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Our services</h2>
+    <p class="sub">Everything you get when you enroll.</p>
+    <div class="grid">
+      <div class="card"><div class="ic">👩‍🏫</div><h3>Live online classes</h3><p>Learn in a live class every session at 7:00 PM.</p></div>
+      <div class="card"><div class="ic">📱</div><h3>Learn on your phone</h3><p>No laptop needed. Everything is taught using CapCut on mobile.</p></div>
+      <div class="card"><div class="ic">🛠️</div><h3>Hands-on practice</h3><p>Edit real videos while you learn, not just watch.</p></div>
+      <div class="card"><div class="ic">💬</div><h3>WhatsApp support</h3><p>Ask questions and get help directly on WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="learn" class="alt">
+  <div class="wrap">
+    <h2>What you will learn</h2>
+    <p class="sub">Everything you need to go from first video to confident creator.</p>
+    <div class="grid">
+      <div class="card"><h3>1. CapCut basics</h3><p>Cutting, trimming, layers, and a smooth editing workflow.</p></div>
+      <div class="card"><h3>2. Viral-style editing</h3><p>Hooks, pacing, transitions, and trending effects.</p></div>
+      <div class="card"><h3>3. Captions and sound</h3><p>Auto captions, voiceovers, music, and sound design.</p></div>
+      <div class="card"><h3>4. Content strategy</h3><p>Plan ideas, post consistently, and grow your page.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="join">
+  <div class="wrap">
+    <h2>How to join</h2>
+    <p class="sub">Joining is simple and takes just a few minutes.</p>
+    <div class="steps">
+      <div class="step"><div><b>Message us on WhatsApp</b><span>Tap the Enroll button and send us a message.</span></div></div>
+      <div class="step"><div><b>Get your access details</b><span>We’ll send you everything you need to join the online class.</span></div></div>
+      <div class="step"><div><b>Join the class at 7:00 PM</b><span>Log in on the start date and learn live from anywhere.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="box">
+      <h3>Course details</h3>
+      <div class="row"><span>Format</span><b>100% Online</b></div>
+      <div class="row"><span>Start date</span><b class="startdate"></b></div>
+      <div class="row"><span>Class time</span><b>7:00 PM</b></div>
+      <div class="row"><span>How to join</span><b>WhatsApp</b></div>
+      <a class="btn wa" href="#">Enroll Now on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <h2>Contact us</h2>
+    <p class="sub">Have a question or ready to join? Message us on WhatsApp.</p>
+    <div class="num" id="num"></div>
+    <p>We reply as soon as we can.</p>
+    <a class="btn wa" href="#">Chat on WhatsApp</a>
+  </div>
+</section>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="dialog">
+    <button class="close" id="close" type="button" aria-label="Close">×</button>
+    <h3 id="mt">Join the journey 🎬</h3>
+    <p>Write your name and email, then enroll on WhatsApp.</p>
+    <form id="f" novalidate>
+      <label for="n">Your name</label>
+      <input id="n" type="text" autocomplete="name" placeholder="Your full name">
+      <label for="e">Your email</label>
+      <input id="e" type="email" autocomplete="email" placeholder="you@example.com">
+      <div class="err" id="err"></div>
+      <button class="btn go" type="submit">Enroll on WhatsApp</button>
+    </form>
+  </div>
+</div>
+
+<footer>© Shaxcorner. All rights reserved.</footer>
+
+<script>
+// EDIT THESE LINES: WhatsApp number (country code, digits only) and start date.
+var WHATSAPP_NUMBER = "25423581699";
+var START_DATE = "1 January 2027";
+
+var modal = document.getElementById("modal");
+function openModal(){ modal.classList.add("open"); document.getElementById("n").focus(); }
+function closeModal(){ modal.classList.remove("open"); }
+document.querySelectorAll(".wa").forEach(function(a){ a.addEventListener("click", function(ev){ ev.preventDefault(); openModal(); }); });
+document.getElementById("close").addEventListener("click", closeModal);
+modal.addEventListener("click", function(ev){ if (ev.target === modal) closeModal(); });
+document.addEventListener("keydown", function(ev){ if (ev.key === "Escape") closeModal(); });
+document.getElementById("f").addEventListener("submit", function(ev){
+  ev.preventDefault();
+  var name = document.getElementById("n").value.trim();
+  var email = document.getElementById("e").value.trim();
+  var err = document.getElementById("err");
+  if (!name) { err.textContent = "Please write your name."; return; }
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { err.textContent = "Please write a valid email."; return; }
+  err.textContent = "";
+  var text = "Hi Shaxcorner! I’d like to enroll in the CapCut content creation course.\nName: " + name + "\nEmail: " + email;
+  var url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(text);
+  var w = window.open(url, "_blank", "noopener");
+  if (!w) { window.location.href = url; }
+  closeModal();
+});
+document.querySelectorAll(".startdate").forEach(function(e){ e.textContent = START_DATE; });
+document.getElementById("num").textContent = "+" + WHATSAPP_NUMBER;
+</script>
+</body>
+</html>
